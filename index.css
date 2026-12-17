@@ -1,10 +1,36 @@
+body{
+    margin: auto;
+}
+
 .jatekter{
 margin:auto;
-display:grid;
-grid-template-columns: repeat(3, 10vw);
-grid-template-rows: repeat(3, 10vw);
+display: grid;
+grid-template-columns: repeat(3, 7vw);
+grid-template-rows: repeat(3, 7vw);
+justify-content: center;
+gap: 7px
+
+;
+}
+
+article{
+    margin: auto;
 }
 main{
     max-width: 1000px;
     margin:auto;
+    text-align: center;
+}
+
+div{
+    text-align: center;
+}
+
+.elem{
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 4vw;
+    background-color: rgb(207, 207, 207);
 }
